@@ -1,0 +1,15 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(206, 216, 224);
+}
+
+.main {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.inputField {
+    margin: 10px;
+}
